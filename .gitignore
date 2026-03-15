@@ -1,0 +1,14 @@
+# 虚拟环境
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 你的 RAG 项目特定忽略项
+faiss_index/
+data/
+
+# 环境变量配置 (通常包含 API Key，绝对不要提交)
+.env

@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+dashscope
+faiss-cpu
+python-dotenv
+streamlit
